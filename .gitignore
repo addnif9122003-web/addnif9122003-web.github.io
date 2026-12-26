@@ -1,0 +1,43 @@
+# OS metadata & thumbnails
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Heavy architecture CAD, BIM & 3D source binaries
+# Keep only lightweight exported web assets (JPG/WebP/PNG/SVG/PDF) in GitHub
+*.dwg
+*.dxf
+*.rvt
+*.rfa
+*.skp
+*.skb
+*.3dm
+*.3dm.bak
+*.blend
+*.ls*
+*.lum
+*.fbx
+*.obj
+*.max
+*.c4d
+
+# Graphic design & print source files
+*.psd
+*.psb
+*.ai
+*.indd
+
+# Archives
+*.zip
+*.rar

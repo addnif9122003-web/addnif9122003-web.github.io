@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" role="img" aria-labelledby="ps-title ps-desc">
+  <title id="ps-title">Schematic Ground Floor Plan and Longitudinal Section A-A' — Teras Baca</title>
+  <desc id="ps-desc">Upper band shows ground floor plan with structural grids A-E and 1-3, solid poche walls, columns, 5 labeled zones, section cut line A-A', and North arrow. Lower band shows longitudinal section A-A' with cantilevered roof overhang, clerestory daylight arrows, cross-ventilation flow, ground datum, and graphic scale bar.</desc>
+  <defs>
+    <pattern id="earth-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#CCCCCC" stroke-width="0.65"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="960" height="620" fill="#FAFAF9"/>
+  <rect x="20" y="20" width="920" height="580" fill="#FFFFFF" stroke="#D6D6CE" stroke-width="0.85"/>
+
+  <!-- Header Strip -->
+  <text x="40" y="44" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#111827" letter-spacing="1.2">FIG. 04</text>
+  <line x1="94" y1="34" x2="94" y2="46" stroke="#D6D6CE" stroke-width="1"/>
+  <text x="106" y="44" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#111827" letter-spacing="0.8">SCHEMATIC PLAN &amp; LONGITUDINAL SECTION A&#8212;A&#x27;</text>
+  <text x="920" y="44" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8" fill="#6B7280" letter-spacing="0.8">SCHEMATIC  ·  ALIGNED GRIDS A&#8211;E</text>
+  <line x1="20" y1="56" x2="940" y2="56" stroke="#D6D6CE" stroke-width="0.85"/>
+
+  <!-- Right sidebar divider -->
+  <line x1="652" y1="56" x2="652" y2="600" stroke="#D6D6CE" stroke-width="0.85"/>
+
+  <!-- ======================= UPPER BAND: PLAN ======================= -->
+  <text x="40" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" font-weight="600" fill="#6B7280" letter-spacing="0.9">01 / GROUND FLOOR PLAN  (FFL +0.45 m)</text>
+
+  <!-- Subtle Courtyard fill & Public Terrace paving -->
+  <rect x="260.0" y="120.0" width="96.0" height="146" fill="#F3F3EE"/>
+  <rect x="164.0" y="266" width="384.0" height="40" fill="#F6F6F2"/>
+  <g stroke="#E2E2DA" stroke-width="0.5">
+    <line x1="180" y1="266" x2="180" y2="306"/><line x1="196" y1="266" x2="196" y2="306"/><line x1="212" y1="266" x2="212" y2="306"/><line x1="228" y1="266" x2="228" y2="306"/><line x1="244" y1="266" x2="244" y2="306"/><line x1="260" y1="266" x2="260" y2="306"/><line x1="276" y1="266" x2="276" y2="306"/><line x1="292" y1="266" x2="292" y2="306"/><line x1="308" y1="266" x2="308" y2="306"/><line x1="324" y1="266" x2="324" y2="306"/><line x1="340" y1="266" x2="340" y2="306"/><line x1="356" y1="266" x2="356" y2="306"/><line x1="372" y1="266" x2="372" y2="306"/><line x1="388" y1="266" x2="388" y2="306"/><line x1="404" y1="266" x2="404" y2="306"/><line x1="420" y1="266" x2="420" y2="306"/><line x1="436" y1="266" x2="436" y2="306"/><line x1="452" y1="266" x2="452" y2="306"/><line x1="468" y1="266" x2="468" y2="306"/><line x1="484" y1="266" x2="484" y2="306"/><line x1="500" y1="266" x2="500" y2="306"/><line x1="516" y1="266" x2="516" y2="306"/><line x1="532" y1="266" x2="532" y2="306"/>
+  </g>
+  <!-- Reading Hall & Archive subtle surface -->
+  <rect x="356.0" y="120.0" width="96.0" height="146" fill="#FCFCFA"/>
+  <rect x="452.0" y="120.0" width="96.0" height="146" fill="#F7F7F3"/>
+  <rect x="164.0" y="120.0" width="96.0" height="146" fill="#FCFCFA"/>
+
+  <!-- Dashed Roof Overhang Perimeter -->
+  <rect x="125.6" y="97.6" width="460.8" height="226.4" fill="none" stroke="#6B7280" stroke-width="0.7" stroke-dasharray="4,3"/>
+  <text x="129.6" y="333.0" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.0" fill="#6B7280">ROOF OVERHANG LINE (2.4 m E/W)</text>
+
+  <!-- Structural Grids -->
+  <line x1="164.0" y1="98" x2="164.0" y2="340" stroke="#9CA3AF" stroke-width="0.55" stroke-dasharray="6,3,1.2,3"/><circle cx="164.0" cy="87" r="9.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85"/><text x="164.0" y="90.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#111827">A</text><line x1="260.0" y1="98" x2="260.0" y2="340" stroke="#9CA3AF" stroke-width="0.55" stroke-dasharray="6,3,1.2,3"/><circle cx="260.0" cy="87" r="9.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85"/><text x="260.0" y="90.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#111827">B</text><line x1="356.0" y1="98" x2="356.0" y2="340" stroke="#9CA3AF" stroke-width="0.55" stroke-dasharray="6,3,1.2,3"/><circle cx="356.0" cy="87" r="9.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85"/><text x="356.0" y="90.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#111827">C</text><line x1="452.0" y1="98" x2="452.0" y2="340" stroke="#9CA3AF" stroke-width="0.55" stroke-dasharray="6,3,1.2,3"/><circle cx="452.0" cy="87" r="9.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85"/><text x="452.0" y="90.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#111827">D</text><line x1="548.0" y1="98" x2="548.0" y2="340" stroke="#9CA3AF" stroke-width="0.55" stroke-dasharray="6,3,1.2,3"/><circle cx="548.0" cy="87" r="9.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85"/><text x="548.0" y="90.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#111827">E</text><line x1="164.0" y1="105" x2="260.0" y2="105" stroke="#6B7280" stroke-width="0.55"/><rect x="198.0" y="99.5" width="28" height="9" fill="#FFFFFF"/><text x="212.0" y="106.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" fill="#6B7280">6.0 m</text><line x1="260.0" y1="105" x2="356.0" y2="105" stroke="#6B7280" stroke-width="0.55"/><rect x="294.0" y="99.5" width="28" height="9" fill="#FFFFFF"/><text x="308.0" y="106.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" fill="#6B7280">6.0 m</text><line x1="356.0" y1="105" x2="452.0" y2="105" stroke="#6B7280" stroke-width="0.55"/><rect x="390.0" y="99.5" width="28" height="9" fill="#FFFFFF"/><text x="404.0" y="106.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" fill="#6B7280">6.0 m</text><line x1="452.0" y1="105" x2="548.0" y2="105" stroke="#6B7280" stroke-width="0.55"/><rect x="486.0" y="99.5" width="28" height="9" fill="#FFFFFF"/><text x="500.0" y="106.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" fill="#6B7280">6.0 m</text><line x1="94" y1="120.0" x2="598" y2="120.0" stroke="#9CA3AF" stroke-width="0.55" stroke-dasharray="6,3,1.2,3"/><circle cx="83" cy="120.0" r="9.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85"/><text x="83" y="123.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#111827">1</text><line x1="94" y1="216.0" x2="598" y2="216.0" stroke="#9CA3AF" stroke-width="0.55" stroke-dasharray="6,3,1.2,3"/><circle cx="83" cy="216.0" r="9.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85"/><text x="83" y="219.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#111827">2</text><line x1="94" y1="312.0" x2="598" y2="312.0" stroke="#9CA3AF" stroke-width="0.55" stroke-dasharray="6,3,1.2,3"/><circle cx="83" cy="312.0" r="9.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85"/><text x="83" y="315.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#111827">3</text>
+
+  <!-- Walls, Glazing, Furniture, Columns -->
+  <rect x="161.2" y="117.2" width="5.6" height="148.8" fill="#111827"/><rect x="161.2" y="117.2" width="101.6" height="5.6" fill="#111827"/><rect x="353.2" y="117.2" width="197.6" height="5.6" fill="#111827"/><rect x="545.2" y="117.2" width="5.6" height="148.8" fill="#111827"/><rect x="161.2" y="263.2" width="38" height="5.6" fill="#111827"/><rect x="226" y="263.2" width="34" height="5.6" fill="#111827"/><rect x="449.6" y="122.8" width="4.8" height="54" fill="#111827"/><rect x="449.6" y="216" width="4.8" height="52.8" fill="#111827"/><rect x="449.2" y="263.2" width="98.8" height="5.6" fill="#111827"/>
+  <line x1="259.0" y1="123.0" x2="259.0" y2="266" stroke="#111827" stroke-width="0.9"/><line x1="261.5" y1="123.0" x2="261.5" y2="266" stroke="#111827" stroke-width="0.9"/><line x1="354.5" y1="123.0" x2="354.5" y2="266" stroke="#111827" stroke-width="0.9"/><line x1="357.0" y1="123.0" x2="357.0" y2="266" stroke="#111827" stroke-width="0.9"/><line x1="359.0" y1="264.8" x2="449.0" y2="264.8" stroke="#111827" stroke-width="0.9"/><line x1="359.0" y1="267.3" x2="449.0" y2="267.3" stroke="#111827" stroke-width="0.9"/>
+  
+      <!-- 05 Gallery plinths -->
+      <rect x="188" y="150" width="48" height="14" fill="#FFFFFF" stroke="#6B7280" stroke-width="0.7"/>
+      <rect x="188" y="218" width="48" height="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="0.7"/>
+      <!-- 02 Courtyard pavers & canopy trees -->
+      <g fill="#FFFFFF" stroke="#9CA3AF" stroke-width="0.55">
+        <rect x="278" y="232" width="16" height="16"/>
+        <rect x="300" y="232" width="16" height="16"/>
+        <rect x="322" y="232" width="16" height="16"/>
+        <rect x="294" y="148" width="16" height="16"/>
+        <rect x="316" y="148" width="16" height="16"/>
+      </g>
+      <circle cx="290" cy="186" r="14" fill="#FFFFFF" stroke="#111827" stroke-width="0.75" stroke-dasharray="2,1.5"/>
+      <circle cx="290" cy="186" r="1.5" fill="#6B7280"/>
+      <circle cx="328" cy="156" r="10.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.75" stroke-dasharray="2,1.5"/>
+      <circle cx="328" cy="156" r="1.3" fill="#6B7280"/>
+      <!-- 03 Main Reading Hall long teak tables -->
+      <rect x="378" y="144" width="52" height="15" fill="#F3F3EE" stroke="#6B7280" stroke-width="0.75"/>
+      <rect x="378" y="178" width="52" height="15" fill="#F3F3EE" stroke="#6B7280" stroke-width="0.75"/>
+      <rect x="378" y="226" width="52" height="15" fill="#F3F3EE" stroke="#6B7280" stroke-width="0.75"/>
+      <!-- 04 Quiet Archive stacks -->
+      <g fill="#EAEAE3" stroke="#6B7280" stroke-width="0.65">
+        <rect x="476" y="138" width="54" height="7"/>
+        <rect x="476" y="158" width="54" height="7"/>
+        <rect x="476" y="178" width="54" height="7"/>
+        <rect x="476" y="222" width="54" height="7"/>
+        <rect x="476" y="242" width="54" height="7"/>
+      </g>
+      <!-- 01 Public Terrace entry steps -->
+      <line x1="164.0" y1="306" x2="548.0" y2="306" stroke="#6B7280" stroke-width="0.6"/>
+      <line x1="164.0" y1="312" x2="548.0" y2="312" stroke="#6B7280" stroke-width="0.6"/>
+      <line x1="164.0" y1="318" x2="548.0" y2="318" stroke="#111827" stroke-width="0.8"/>
+      <!-- Timber louver screen ticks along south edge -->
+      <line x1="362" y1="264" x2="362" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="370" y1="264" x2="370" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="378" y1="264" x2="378" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="386" y1="264" x2="386" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="394" y1="264" x2="394" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="402" y1="264" x2="402" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="410" y1="264" x2="410" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="418" y1="264" x2="418" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="426" y1="264" x2="426" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="434" y1="264" x2="434" y2="269" stroke="#111827" stroke-width="0.9"/><line x1="442" y1="264" x2="442" y2="269" stroke="#111827" stroke-width="0.9"/>
+    
+  <rect x="160.8" y="116.8" width="6.4" height="6.4" fill="#111827"/><rect x="160.8" y="212.8" width="6.4" height="6.4" fill="#111827"/><rect x="160.8" y="308.8" width="6.4" height="6.4" fill="#111827"/><rect x="256.8" y="116.8" width="6.4" height="6.4" fill="#111827"/><rect x="256.8" y="212.8" width="6.4" height="6.4" fill="#111827"/><rect x="256.8" y="308.8" width="6.4" height="6.4" fill="#111827"/><rect x="352.8" y="116.8" width="6.4" height="6.4" fill="#111827"/><rect x="352.8" y="212.8" width="6.4" height="6.4" fill="#111827"/><rect x="352.8" y="308.8" width="6.4" height="6.4" fill="#111827"/><rect x="448.8" y="116.8" width="6.4" height="6.4" fill="#111827"/><rect x="448.8" y="212.8" width="6.4" height="6.4" fill="#111827"/><rect x="448.8" y="308.8" width="6.4" height="6.4" fill="#111827"/><rect x="544.8" y="116.8" width="6.4" height="6.4" fill="#111827"/><rect x="544.8" y="212.8" width="6.4" height="6.4" fill="#111827"/><rect x="544.8" y="308.8" width="6.4" height="6.4" fill="#111827"/>
+
+  <!-- Section Cut Line A—A' -->
+  
+      <g>
+        <line x1="112" y1="194.0" x2="152" y2="194.0" stroke="#111827" stroke-width="1.6"/>
+        <line x1="152" y1="194.0" x2="558" y2="194.0" stroke="#111827" stroke-width="1.0" stroke-dasharray="10,4,2,4"/>
+        <line x1="558" y1="194.0" x2="598" y2="194.0" stroke="#111827" stroke-width="1.6"/>
+        <!-- Section arrow heads pointing North (up) -->
+        <polygon points="116,194.0 116,180.0 123,180.0" fill="#111827"/>
+        <circle cx="105" cy="194.0" r="9.5" fill="#111827"/>
+        <text x="105" y="197.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#FFFFFF">A</text>
+        <polygon points="594,194.0 594,180.0 587,180.0" fill="#111827"/>
+        <circle cx="605" cy="194.0" r="9.5" fill="#111827"/>
+        <text x="605" y="197.3" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#FFFFFF">A&#x27;</text>
+      </g>
+    
+
+  <!-- Zone Labels -->
+  <g text-anchor="middle">
+          <rect x="318.0" y="276.0" width="76" height="19" fill="#FFFFFF" opacity="0.93" stroke="#D6D6CE" stroke-width="0.5"/>
+          <text x="356.0" y="284.5" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" font-weight="600" fill="#111827" letter-spacing="0.6">01</text>
+          <text x="356.0" y="292.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="6.8" fill="#6B7280">Public Terrace</text>
+        </g>
+  <g text-anchor="middle">
+          <rect x="270.0" y="204.0" width="76" height="19" fill="#FFFFFF" opacity="0.93" stroke="#D6D6CE" stroke-width="0.5"/>
+          <text x="308.0" y="212.5" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" font-weight="600" fill="#111827" letter-spacing="0.6">02</text>
+          <text x="308.0" y="220.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="6.8" fill="#6B7280">Shaded Courtyard</text>
+        </g>
+  <g text-anchor="middle">
+          <rect x="366.0" y="200.0" width="76" height="19" fill="#FFFFFF" opacity="0.93" stroke="#D6D6CE" stroke-width="0.5"/>
+          <text x="404.0" y="208.5" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" font-weight="600" fill="#111827" letter-spacing="0.6">03</text>
+          <text x="404.0" y="216.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="6.8" fill="#6B7280">Main Reading Hall</text>
+        </g>
+  <g text-anchor="middle">
+          <rect x="462.0" y="200.0" width="76" height="19" fill="#FFFFFF" opacity="0.93" stroke="#D6D6CE" stroke-width="0.5"/>
+          <text x="500.0" y="208.5" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" font-weight="600" fill="#111827" letter-spacing="0.6">04</text>
+          <text x="500.0" y="216.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="6.8" fill="#6B7280">Quiet Archive</text>
+        </g>
+  <g text-anchor="middle">
+          <rect x="174.0" y="164.0" width="76" height="19" fill="#FFFFFF" opacity="0.93" stroke="#D6D6CE" stroke-width="0.5"/>
+          <text x="212.0" y="172.5" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" font-weight="600" fill="#111827" letter-spacing="0.6">05</text>
+          <text x="212.0" y="180.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="6.8" fill="#6B7280">Gallery</text>
+        </g>
+
+  <!-- Horizontal Divider between Plan & Section -->
+  <line x1="20" y1="366" x2="652" y2="366" stroke="#D6D6CE" stroke-width="0.85"/>
+
+  <!-- Faint vertical alignment projections -->
+  <line x1="164.0" y1="344" x2="164.0" y2="412" stroke="#E2E2DA" stroke-width="0.6" stroke-dasharray="2,3"/><line x1="260.0" y1="344" x2="260.0" y2="412" stroke="#E2E2DA" stroke-width="0.6" stroke-dasharray="2,3"/><line x1="356.0" y1="344" x2="356.0" y2="412" stroke="#E2E2DA" stroke-width="0.6" stroke-dasharray="2,3"/><line x1="452.0" y1="344" x2="452.0" y2="412" stroke="#E2E2DA" stroke-width="0.6" stroke-dasharray="2,3"/><line x1="548.0" y1="344" x2="548.0" y2="412" stroke="#E2E2DA" stroke-width="0.6" stroke-dasharray="2,3"/>
+
+  <!-- ======================= LOWER BAND: SECTION A-A' ======================= -->
+  <text x="40" y="388" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" font-weight="600" fill="#6B7280" letter-spacing="0.9">02 / LONGITUDINAL SECTION A&#8212;A&#x27;</text>
+
+  <!-- Section Grid lines -->
+  <line x1="164.0" y1="414" x2="164.0" y2="544" stroke="#9CA3AF" stroke-width="0.45" stroke-dasharray="5,3,1,3"/><text x="164.0" y="556" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.2" fill="#6B7280">A</text><line x1="260.0" y1="414" x2="260.0" y2="544" stroke="#9CA3AF" stroke-width="0.45" stroke-dasharray="5,3,1,3"/><text x="260.0" y="556" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.2" fill="#6B7280">B</text><line x1="356.0" y1="414" x2="356.0" y2="544" stroke="#9CA3AF" stroke-width="0.45" stroke-dasharray="5,3,1,3"/><text x="356.0" y="556" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.2" fill="#6B7280">C</text><line x1="452.0" y1="414" x2="452.0" y2="544" stroke="#9CA3AF" stroke-width="0.45" stroke-dasharray="5,3,1,3"/><text x="452.0" y="556" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.2" fill="#6B7280">D</text><line x1="548.0" y1="414" x2="548.0" y2="544" stroke="#9CA3AF" stroke-width="0.45" stroke-dasharray="5,3,1,3"/><text x="548.0" y="556" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.2" fill="#6B7280">E</text>
+
+  <!-- Earth / Subgrade poche below ground datum -->
+  <rect x="64" y="524.0" width="554" height="16" fill="url(#earth-hatch)"/>
+  <!-- Continuous Ground Datum Line -->
+  <line x1="56" y1="524.0" x2="626" y2="524.0" stroke="#111827" stroke-width="1.4"/>
+
+  <!-- Raised concrete floor slab plinth -->
+  <rect x="158.0" y="516.0" width="396.0" height="8.0" fill="#111827"/>
+  <!-- Recessed courtyard gravel bed -->
+  <rect x="263.0" y="516.0" width="90.0" height="8.0" fill="#F3F3EE" stroke="#111827" stroke-width="0.7"/>
+
+  <!-- Cut Concrete Structural Walls (Gallery West A, Archive Divider D, Archive East E) -->
+  <rect x="161.0" y="447.0" width="6" height="69.0" fill="#111827"/>
+  <rect x="449.5" y="458.0" width="5" height="58.0" fill="#111827"/>
+  <rect x="545.0" y="447.0" width="6" height="69.0" fill="#111827"/>
+
+  <!-- Courtyard Columns & Mullions in elevation -->
+  <rect x="257.6" y="458.0" width="4.8" height="58.0" fill="#6B7280"/>
+  <rect x="353.6" y="432.0" width="4.8" height="84.0" fill="#6B7280"/>
+  <!-- Clerestory glazing vertical mullions -->
+  <line x1="354.8" y1="447.0" x2="354.8" y2="432.0" stroke="#111827" stroke-width="0.75"/>
+  <line x1="357.2" y1="447.0" x2="357.2" y2="432.0" stroke="#111827" stroke-width="0.75"/>
+
+  <!-- Cantilevered Roof Profile (West wing + Gallery overhangs past A by 2.4m) -->
+  <rect x="125.6" y="447.0" width="144.4" height="11.0" fill="#111827"/>
+  <!-- Timber baffle underside line -->
+  <line x1="125.6" y1="460.0" x2="270.0" y2="460.0" stroke="#6B7280" stroke-width="0.8"/>
+
+  <!-- Reading Hall lifted clerestory roof profile (extending over Archive & overhanging East by 2.4m) -->
+  <rect x="344.0" y="421.0" width="116.0" height="11.0" fill="#111827"/>
+  <line x1="344.0" y1="434.0" x2="460.0" y2="434.0" stroke="#6B7280" stroke-width="0.8"/>
+  <!-- East Archive wing roof lowering back to datum & cantilevered past E by 2.4m -->
+  <rect x="452.0" y="447.0" width="134.4" height="11.0" fill="#111827"/>
+
+  <!-- Section Interior Elements: Gallery frame, Courtyard tree, Reading table, Archive stacks -->
+  <rect x="192" y="476" width="38" height="22" fill="none" stroke="#6B7280" stroke-width="0.7"/>
+  <rect x="198" y="505" width="26" height="11" fill="#F3F3EE" stroke="#6B7280" stroke-width="0.65"/>
+  
+      <g stroke="#111827" fill="none">
+        <path d="M 296,520 L 296,474 M 296,486 L 288,476 M 296,482 L 304,473" stroke-width="1.05"/>
+        <ellipse cx="296" cy="466" rx="22" ry="13" fill="#F3F3EE" stroke="#6B7280" stroke-width="0.75" stroke-dasharray="2.2,1.6"/>
+      </g>
+    
+  <rect x="382" y="504" width="44" height="2.6" fill="#6B7280"/>
+  <line x1="386" y1="506.6" x2="386" y2="516" stroke="#6B7280" stroke-width="1.2"/>
+  <line x1="422" y1="506.6" x2="422" y2="516" stroke="#6B7280" stroke-width="1.2"/>
+  <!-- Archive shelving in section -->
+  <rect x="478" y="476" width="54" height="40" fill="#EAEAE3" stroke="#6B7280" stroke-width="0.65"/>
+  <line x1="478" y1="486" x2="532" y2="486" stroke="#6B7280" stroke-width="0.5"/>
+  <line x1="478" y1="496" x2="532" y2="496" stroke="#6B7280" stroke-width="0.5"/>
+  <line x1="478" y1="506" x2="532" y2="506" stroke="#6B7280" stroke-width="0.5"/>
+
+  <!-- Human scale silhouettes -->
+  <g fill="#6B7280" opacity="0.72">
+          <circle cx="236" cy="491.5" r="2.2"/>
+          <path d="M 233.2,495.0 Q 236,494.0 238.8,495.0 L 238.2,505.0 L 237.8,516.0 L 236.4,516.0 L 236,506.5 L 235.6,516.0 L 234.2,516.0 L 233.8,505.0 Z"/>
+        </g>
+  <g fill="#6B7280" opacity="0.72">
+          <circle cx="404" cy="491.5" r="2.2"/>
+          <path d="M 401.2,495.0 Q 404,494.0 406.8,495.0 L 406.2,505.0 L 405.8,516.0 L 404.4,516.0 L 404,506.5 L 403.6,516.0 L 402.2,516.0 L 401.8,505.0 Z"/>
+        </g>
+
+  <!-- Daylight & Ventilation Flow Arrows -->
+  
+      <g stroke="#111827" stroke-width="0.95" stroke-dasharray="2.5,2" fill="none">
+        <line x1="346" y1="422" x2="394" y2="494"/>
+        <line x1="336" y1="432" x2="378" y2="496"/>
+      </g>
+      <polygon points="396,497 389,493 394,489" fill="#111827"/>
+      <polygon points="380,499 373,495 378,491" fill="#111827"/>
+      <text x="410" y="413" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.3" font-weight="600" fill="#111827" letter-spacing="0.4">CLERESTORY DAYLIGHT</text>
+    
+  
+      <g fill="none" stroke="#111827" stroke-width="1.1">
+        <path d="M 596,492 C 566,492 544,492 518,488 C 482,482 442,482 404,486 C 362,490 326,482 310,446 L 306,426"/>
+        <path d="M 301.5,431 L 306,424 L 310.5,431" stroke-width="1.05"/>
+        <path d="M 588,506 L 560,506"/>
+        <path d="M 565,503 L 559,506 L 565,509" stroke-width="1.0"/>
+      </g>
+      <text x="614" y="485" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.2" font-weight="600" fill="#111827">BREEZE IN</text>
+      <text x="272" y="419" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.2" fill="#6B7280">STACK OUT</text>
+    
+
+  <!-- Room labels beneath section -->
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" fill="#111827" text-anchor="middle" letter-spacing="0.4">
+    <text x="212" y="571">05 GALLERY</text>
+    <text x="308" y="571">02 COURTYARD</text>
+    <text x="404" y="571">03 READING HALL</text>
+    <text x="500" y="571">04 ARCHIVE</text>
+  </g>
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.0" fill="#6B7280" text-anchor="middle">
+    <text x="145" y="470">2.4m</text>
+    <text x="567" y="470">2.4m</text>
+  </g>
+
+  <!-- Datum Markers -->
+  <g>
+          <polygon points="68,524.0 64,518.0 72,518.0" fill="#FFFFFF" stroke="#111827" stroke-width="0.75"/>
+          <line x1="60" y1="524.0" x2="108" y2="524.0" stroke="#6B7280" stroke-width="0.55"/>
+          <text x="75" y="521.8" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" fill="#111827">±0.00 GL</text>
+        </g>
+  <g>
+          <polygon points="68,500.0 64,494.0 72,494.0" fill="#FFFFFF" stroke="#111827" stroke-width="0.75"/>
+          <line x1="60" y1="500.0" x2="108" y2="500.0" stroke="#6B7280" stroke-width="0.55"/>
+          <text x="75" y="497.8" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.4" fill="#111827">+0.45 FFL</text>
+        </g>
+  <line x1="68" y1="500.0" x2="108" y2="516.0" stroke="#9CA3AF" stroke-width="0.45" stroke-dasharray="1.5,1.5"/>
+
+  <!-- ======================= RIGHT SIDEBAR ======================= -->
+  <g transform="translate(674,0)">
+    <text x="122" y="84" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.2" fill="#6B7280" letter-spacing="1.0">NORTH ARROW</text>
+    <g transform="translate(122.0,134.0)">
+      <circle cx="0" cy="0" r="25.0" fill="#FFFFFF" stroke="#111827" stroke-width="0.9"/>
+      <line x1="0" y1="-31.0" x2="0" y2="29.0" stroke="#9CA3AF" stroke-width="0.6"/>
+      <line x1="-29.0" y1="0" x2="29.0" y2="0" stroke="#9CA3AF" stroke-width="0.6"/>
+      <polygon points="0,-23.0 -7.0,7.0 0,2.5" fill="#111827"/>
+      <polygon points="0,-23.0 7.0,7.0 0,2.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.85" stroke-linejoin="round"/>
+      <text x="0" y="-35.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#111827" letter-spacing="1.2">N</text>
+    </g>
+    <line x1="0" y1="184" x2="244" y2="184" stroke="#D6D6CE" stroke-width="0.75"/>
+
+    <text x="0" y="205" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.8" font-weight="600" fill="#111827" letter-spacing="1.0">PROGRAM SCHEDULE</text>
+    <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.4">
+      <text x="0" y="226" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.4" font-weight="600" fill="#111827">01</text>
+      <text x="20" y="226" fill="#111827">Public Terrace</text>
+      <text x="244" y="226" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" fill="#6B7280">180 m²</text>
+      <line x1="0" y1="233" x2="244" y2="233" stroke="#EBEBE5" stroke-width="0.6"/>
+
+      <text x="0" y="248" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.4" font-weight="600" fill="#111827">02</text>
+      <text x="20" y="248" fill="#111827">Shaded Courtyard</text>
+      <text x="244" y="248" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" fill="#6B7280">260 m²</text>
+      <line x1="0" y1="255" x2="244" y2="255" stroke="#EBEBE5" stroke-width="0.6"/>
+
+      <text x="0" y="270" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.4" font-weight="600" fill="#111827">03</text>
+      <text x="20" y="270" fill="#111827">Main Reading Hall</text>
+      <text x="244" y="270" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" fill="#6B7280">340 m²</text>
+      <line x1="0" y1="277" x2="244" y2="277" stroke="#EBEBE5" stroke-width="0.6"/>
+
+      <text x="0" y="292" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.4" font-weight="600" fill="#111827">04</text>
+      <text x="20" y="292" fill="#111827">Quiet Archive</text>
+      <text x="244" y="292" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" fill="#6B7280">150 m²</text>
+      <line x1="0" y1="299" x2="244" y2="299" stroke="#EBEBE5" stroke-width="0.6"/>
+
+      <text x="0" y="314" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.4" font-weight="600" fill="#111827">05</text>
+      <text x="20" y="314" fill="#111827">Gallery</text>
+      <text x="244" y="314" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" fill="#6B7280">140 m²</text>
+      <line x1="0" y1="321" x2="244" y2="321" stroke="#EBEBE5" stroke-width="0.6"/>
+
+      <text x="0" y="336" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.4" font-weight="600" fill="#111827">06</text>
+      <text x="20" y="336" fill="#6B7280">Support &amp; Core (W edge)</text>
+      <text x="244" y="336" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" fill="#6B7280">110 m²</text>
+      <line x1="0" y1="343" x2="244" y2="343" stroke="#111827" stroke-width="0.75"/>
+
+      <text x="20" y="359" font-weight="600" fill="#111827">Total Program (1,250 m² site)</text>
+      <text x="244" y="359" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.6" font-weight="600" fill="#111827">1,180 m²</text>
+    </g>
+
+    <line x1="0" y1="378" x2="244" y2="378" stroke="#D6D6CE" stroke-width="0.75"/>
+
+    <!-- Section Notes & Legend -->
+    <text x="0" y="400" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.8" font-weight="600" fill="#111827" letter-spacing="1.0">DRAWING NOTES</text>
+    <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.4" fill="#6B7280">
+      <rect x="0" y="414" width="18" height="8" fill="#111827"/>
+      <text x="28" y="421" fill="#111827">Cut concrete wall / slab poché</text>
+
+      <line x1="0" y1="437" x2="18" y2="437" stroke="#111827" stroke-width="0.9" stroke-dasharray="3,2"/>
+      <text x="28" y="440" fill="#111827">Roof overhang projection</text>
+
+      <line x1="0" y1="455" x2="18" y2="455" stroke="#111827" stroke-width="0.95" stroke-dasharray="2,2"/>
+      <text x="28" y="458" fill="#111827">Clerestory daylight path</text>
+
+      <line x1="0" y1="473" x2="18" y2="473" stroke="#111827" stroke-width="1.15"/>
+      <text x="28" y="476" fill="#111827">Cross-ventilation / stack flow</text>
+    </g>
+
+    <line x1="0" y1="496" x2="244" y2="496" stroke="#D6D6CE" stroke-width="0.75"/>
+
+    <!-- Graphic Scale Bar: 0 2 5 10m at 16 px/m -->
+    <g transform="translate(0.0,524.0)">
+<text x="0" y="-8" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.5" fill="#6B7280" letter-spacing="0.9">GRAPHIC SCALE (METERS)</text>
+<rect x="0.0" y="0" width="32.0" height="5.5" fill="#111827" stroke="#111827" stroke-width="0.8"/>
+<rect x="32.0" y="0" width="48.0" height="5.5" fill="#FFFFFF" stroke="#111827" stroke-width="0.8"/>
+<rect x="80.0" y="0" width="80.0" height="5.5" fill="#111827" stroke="#111827" stroke-width="0.8"/>
+<line x1="0.0" y1="5.5" x2="0.0" y2="9.5" stroke="#111827" stroke-width="0.75"/>
+<text x="0.0" y="19.0" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.5" fill="#111827">0</text>
+<line x1="32.0" y1="5.5" x2="32.0" y2="9.5" stroke="#111827" stroke-width="0.75"/>
+<text x="32.0" y="19.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.5" fill="#111827">2</text>
+<line x1="80.0" y1="5.5" x2="80.0" y2="9.5" stroke="#111827" stroke-width="0.75"/>
+<text x="80.0" y="19.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.5" fill="#111827">5</text>
+<line x1="160.0" y1="5.5" x2="160.0" y2="9.5" stroke="#111827" stroke-width="0.75"/>
+<text x="160.0" y="19.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="7.5" fill="#111827">10m</text>
+</g>
+
+    <text x="0" y="576" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.9" fill="#6B7280" letter-spacing="0.6">PROJECT: TERAS BACA PAVILION</text>
+    <text x="0" y="588" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="6.9" fill="#6B7280" letter-spacing="0.6">SHEET A-104  ·  SCHEMATIC  ·  REV 01</text>
+  </g>
+</svg>
