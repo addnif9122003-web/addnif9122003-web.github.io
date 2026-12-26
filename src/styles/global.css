@@ -1,0 +1,273 @@
+@layer reset {
+  html {
+    box-sizing: border-box;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body,
+  header,
+  nav,
+  main,
+  section,
+  article,
+  aside,
+  footer,
+  div,
+  figure,
+  figcaption,
+  dialog,
+  table,
+  th,
+  td,
+  ul,
+  ol,
+  li,
+  dl,
+  dt,
+  dd,
+  a,
+  button {
+    box-sizing: border-box;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  figure,
+  blockquote,
+  dl,
+  dd,
+  ul,
+  ol {
+    margin: 0;
+  }
+
+  ul,
+  ol {
+    padding: 0;
+    list-style: none;
+  }
+
+  img,
+  svg {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+
+  button {
+    font: inherit;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+  }
+
+  a {
+    color: inherit;
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    line-height: 1.6;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    min-block-size: 100dvb;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+    color: var(--ink-primary);
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  :where(a:any-link, button, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--ink-primary);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: var(--ink-primary);
+    color: var(--bg-canvas);
+  }
+}
+
+@layer utilities {
+  .container {
+    inline-size: min(100% - 2 * var(--gutter), var(--container-max));
+    margin-inline: auto;
+  }
+
+  .mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .section-label {
+    font-family: var(--font-display);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-primary);
+  }
+
+  .muted {
+    color: var(--ink-muted);
+  }
+
+  .secondary {
+    color: var(--ink-secondary);
+  }
+
+  .visually-hidden:where(:not(:focus-within, :active)) {
+    position: absolute !important;
+    clip-path: inset(50%) !important;
+    overflow: hidden !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    white-space: nowrap !important;
+  }
+
+  .skip-link:focus-visible {
+    position: fixed;
+    inset-block-start: 0.75rem;
+    inset-inline-start: 0.75rem;
+    z-index: 1000;
+    background-color: var(--ink-primary);
+    color: var(--bg-canvas);
+    padding: 0.625rem 1rem;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    text-decoration: none;
+    outline: 2px solid var(--bg-canvas);
+    outline-offset: 2px;
+  }
+
+  .print-only {
+    display: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 15mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #0D0D0D !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  body {
+    display: block;
+    min-block-size: auto;
+  }
+
+  .site-header {
+    position: static !important;
+    border-block-end: 1pt solid #0D0D0D !important;
+  }
+
+  .site-nav,
+  .filter-bar,
+  .index-preview-col,
+  .copy-wrap,
+  .plate-lightbox,
+  .plate-inspect-cue,
+  .project-pager,
+  .print-hide,
+  .back-to-top,
+  .skip-link {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .container {
+    inline-size: 100% !important;
+    max-inline-size: none !important;
+    margin-inline: 0 !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  figure,
+  .spec-grid,
+  .index-row,
+  .cv-entry,
+  .tools-group,
+  .plate-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .plate-frame img,
+  .plate-sheet img {
+    max-block-size: 155mm !important;
+    inline-size: 100% !important;
+    object-fit: contain !important;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-family: var(--font-mono);
+    font-size: 8pt;
+    color: #4A4A48;
+  }
+
+  .site-footer {
+    border-block-start: 1pt solid #E2E2DE !important;
+    margin-block-start: 8mm !important;
+  }
+}

@@ -1,5 +1,7 @@
 # Panduan Mengelola Portofolio Arsitektur di GitHub
 
+> **Catatan Versi 2 (`v2-astro-monograph`):** Branch ini berisi rebuild portofolio menggunakan **Astro** + Content Collections (`src/content/projects/*.md`) dan data profil terpusat (`src/data/site.ts`). Aturan visual lengkap ada di [`DESIGN.md`](./DESIGN.md), dan ringkasan migrasi/deploy GitHub Actions ada di [`README.md`](./README.md). Jangan merge ke `main` sebelum gambar asli dan data `[To Be Filled]` selesai diisi.
+
 Halo **Adhin**! Panduan ini dibuat khusus untuk kamu — mahasiswa arsitektur tanpa latar belakang coding maupun Git — supaya kamu bisa mengelola, memperbarui, dan memamerkan portofolio **[addnif9122003-web.github.io](https://addnif9122003-web.github.io/)** dengan tenang, rapi, dan aman.
 
 Kamu tidak perlu menghafal perintah terminal yang rumit. Cukup pahami cara kerjanya dengan analogi dunia arsitektur, lalu arahkan AI (seperti Antigravity) memakai template prompt siap pakai di bawah.

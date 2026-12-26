@@ -1,0 +1,23 @@
+{
+  "name": "addnif9122003-web-portfolio",
+  "type": "module",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "plates": "node scripts/generate-plates.mjs"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "^6.0.0",
+    "@fontsource/dm-sans": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.8.0"
+  }
+}

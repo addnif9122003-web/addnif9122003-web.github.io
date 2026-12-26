@@ -1,0 +1,41 @@
+# Deploy Astro static build to GitHub Pages.
+# NOTE: Keep this workflow on branch `v2-astro-monograph` until original studio
+# drawings are inserted. When ready to publish v2:
+# 1. Merge `v2-astro-monograph` into `main` via Pull Request.
+# 2. In GitHub repo Settings -> Pages -> Build and deployment -> Source,
+#    switch from "Deploy from a branch" to "GitHub Actions".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      - name: Install, build, and upload Astro site
+        uses: withastro/action@v6
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,651 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PlateLightbox from '../../components/PlateLightbox.astro';
+import { SITE } from '../../data/site';
+
+export async function getStaticPaths() {
+  const projects = (await getCollection('projects')).sort(
+    (a, b) => a.data.order - b.data.order,
+  );
+
+  return projects.map((project, index) => {
+    const prevProject = projects[(index - 1 + projects.length) % projects.length];
+    const nextProject = projects[(index + 1) % projects.length];
+    return {
+      params: { slug: project.id },
+      props: { project, prevProject, nextProject },
+    };
+  });
+}
+
+const { project, prevProject, nextProject } = Astro.props;
+const { Content } = await render(project);
+const [heroPlate, ...secondaryPlates] = project.data.plates;
+---
+
+<BaseLayout
+  title={`${project.data.title} — ${SITE.name}`}
+  description={project.data.summary}
+  ogImage={project.data.coverPlate.src}
+>
+  <article class="project-page">
+    <!-- Top Breadcrumb & Title Block -->
+    <header class="project-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/#index" class="breadcrumb-link">
+            <span aria-hidden="true">←</span> Index
+          </a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span class="breadcrumb-current">{project.data.category}</span>
+        </nav>
+
+        <div class="header-grid">
+          <div class="title-block">
+            <p class="slot-status">{project.data.status}</p>
+            <h1 class="project-title">{project.data.title}</h1>
+            <p class="project-subtitle">{project.data.subtitle}</p>
+          </div>
+
+          <dl class="spec-grid" aria-label="Project specifications">
+            <div>
+              <dt>Category</dt>
+              <dd>{project.data.category}</dd>
+            </div>
+            <div>
+              <dt>Year</dt>
+              <dd class="mono">{project.data.year}</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>{project.data.location}</dd>
+            </div>
+            <div>
+              <dt>Area / Size</dt>
+              <dd class="mono">{project.data.area}</dd>
+            </div>
+            <div>
+              <dt>Scale</dt>
+              <dd class="mono">{project.data.scale}</dd>
+            </div>
+            <div>
+              <dt>Role</dt>
+              <dd>{project.data.role}</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </header>
+
+    <!-- Primary Plate (Full-width visual focus) -->
+    {heroPlate && (
+      <section class="plate-band" aria-label={`Primary plate: ${heroPlate.title}`}>
+        <div class="container">
+          <figure class="plate-figure">
+            <button
+              type="button"
+              class="plate-trigger"
+              data-lightbox-trigger="0"
+              aria-label={`Inspect ${heroPlate.code} ${heroPlate.title} in full-screen lightbox`}
+            >
+              <span
+                class:list={[
+                  'plate-sheet',
+                  heroPlate.ratio === '16:10'
+                    ? 'ratio-16-10'
+                    : heroPlate.ratio === '3:2'
+                      ? 'ratio-3-2'
+                      : 'ratio-4-3',
+                ]}
+              >
+                <img
+                  src={heroPlate.src}
+                  alt={heroPlate.alt}
+                  width={heroPlate.width}
+                  height={heroPlate.height}
+                  loading="eager"
+                  decoding="async"
+                />
+                <span class="plate-inspect-cue" aria-hidden="true">Inspect +</span>
+              </span>
+            </button>
+            <figcaption class="plate-caption">
+              <span class="caption-main">
+                <span class="mono caption-code">{heroPlate.code}</span>
+                <span>{heroPlate.title} — {heroPlate.caption}</span>
+              </span>
+              <span class="mono caption-meta">
+                {heroPlate.drawingType} · {heroPlate.scale} · {heroPlate.ratio}
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    )}
+
+    <!-- Dense Factual Brief & Optional Program Schedule (~20–30% text ratio) -->
+    <section class="brief-band" aria-labelledby="brief-heading">
+      <div class="container brief-grid">
+        <div class="brief-aside">
+          <h2 id="brief-heading" class="section-label">Project Brief</h2>
+          <div class="tools-block">
+            <p class="tools-label">Tools &amp; Media</p>
+            <ul class="tools-list">
+              {project.data.tools.map((tool) => (
+                <li>{tool}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div class="brief-content">
+          <div class="prose">
+            <Content />
+          </div>
+
+          {project.data.programTable && project.data.programTable.length > 0 && (
+            <div class="table-scroll" role="region" aria-label="Program area schedule" tabindex="0">
+              <table class="program-table">
+                <caption>Program Schedule (Placeholder Reference)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Zone</th>
+                    <th scope="col">Space</th>
+                    <th scope="col" class="num">Area</th>
+                    <th scope="col">Note</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {project.data.programTable.map((row) => (
+                    <tr>
+                      <td class="mono">{row.zone}</td>
+                      <td>{row.space}</td>
+                      <td class="mono num">{row.area}</td>
+                      <td class="secondary">{row.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+
+    <!-- Remaining Architectural Plates (Large Monograph Sequence) -->
+    <section class="plates-sequence" aria-label="Drawing and study plates">
+      <div class="container sequence-stack">
+        {secondaryPlates.map((plate, offset) => {
+          const idx = offset + 1;
+          return (
+            <figure class="plate-figure">
+              <button
+                type="button"
+                class="plate-trigger"
+                data-lightbox-trigger={String(idx)}
+                aria-label={`Inspect ${plate.code} ${plate.title} in full-screen lightbox`}
+              >
+                <span
+                  class:list={[
+                    'plate-sheet',
+                    plate.ratio === '16:10'
+                      ? 'ratio-16-10'
+                      : plate.ratio === '3:2'
+                        ? 'ratio-3-2'
+                        : 'ratio-4-3',
+                  ]}
+                >
+                  <img
+                    src={plate.src}
+                    alt={plate.alt}
+                    width={plate.width}
+                    height={plate.height}
+                    loading="eager"
+                    decoding="async"
+                  />
+                  <span class="plate-inspect-cue" aria-hidden="true">Inspect +</span>
+                </span>
+              </button>
+              <figcaption class="plate-caption">
+                <span class="caption-main">
+                  <span class="mono caption-code">{plate.code}</span>
+                  <span>{plate.title} — {plate.caption}</span>
+                </span>
+                <span class="mono caption-meta">
+                  {plate.drawingType} · {plate.scale} · {plate.ratio}
+                </span>
+              </figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    </section>
+
+    <!-- Previous / Next Project Navigation -->
+    <nav class="project-pager" aria-label="Project sequence">
+      <div class="container pager-grid">
+        <a href={`/projects/${prevProject.id}`} class="pager-link pager-prev">
+          <span class="pager-dir">← Previous</span>
+          <span class="pager-title">{prevProject.data.title}</span>
+          <span class="mono pager-meta">{prevProject.data.category}</span>
+        </a>
+
+        <a href="/" class="pager-index">All Projects</a>
+
+        <a href={`/projects/${nextProject.id}`} class="pager-link pager-next">
+          <span class="pager-dir">Next →</span>
+          <span class="pager-title">{nextProject.data.title}</span>
+          <span class="mono pager-meta">{nextProject.data.category}</span>
+        </a>
+      </div>
+    </nav>
+  </article>
+
+  <PlateLightbox plates={project.data.plates} projectTitle={project.data.title} />
+</BaseLayout>
+
+<style>
+  @layer components {
+    .project-header {
+      padding-block: clamp(1.5rem, 3vw, 2.25rem) clamp(1.5rem, 3vw, 2.25rem);
+      border-block-end: 1px solid var(--border-subtle);
+    }
+
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: var(--text-xs);
+      color: var(--ink-muted);
+      margin-block-end: 1.25rem;
+    }
+
+    .breadcrumb-link {
+      text-decoration: none;
+      color: var(--ink-primary);
+      font-weight: 500;
+      min-block-size: 1.75rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .breadcrumb-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.2rem;
+    }
+
+    .header-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 1.5rem 2rem;
+      align-items: end;
+    }
+
+    .title-block {
+      grid-column: 1 / span 7;
+      display: grid;
+      gap: 0.5rem;
+    }
+
+    .slot-status {
+      font-size: var(--text-xs);
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .project-title {
+      font-size: var(--text-2xl);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+    }
+
+    .project-subtitle {
+      font-size: var(--text-md);
+      color: var(--ink-secondary);
+      max-inline-size: 52ch;
+    }
+
+    .spec-grid {
+      grid-column: 8 / -1;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-block-start: 1px solid var(--border-strong);
+      border-inline-start: 1px solid var(--border-subtle);
+    }
+
+    .spec-grid > div {
+      display: grid;
+      gap: 0.15rem;
+      padding: 0.625rem 0.75rem;
+      border-inline-end: 1px solid var(--border-subtle);
+      border-block-end: 1px solid var(--border-subtle);
+    }
+
+    .spec-grid dt {
+      font-size: 0.6875rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .spec-grid dd {
+      font-size: var(--text-xs);
+      color: var(--ink-primary);
+      font-weight: 500;
+    }
+
+    /* Plates */
+    .plate-band {
+      padding-block: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    .plates-sequence {
+      padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(2rem, 4vw, 3.25rem);
+    }
+
+    .sequence-stack {
+      display: grid;
+      gap: clamp(2rem, 4vw, 3.5rem);
+    }
+
+    .plate-figure {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .plate-trigger {
+      display: block;
+      inline-size: 100%;
+      text-align: start;
+      cursor: zoom-in;
+    }
+
+    .plate-sheet {
+      position: relative;
+      display: block;
+      inline-size: 100%;
+      background-color: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      overflow: clip;
+      transition: border-color var(--duration-base) ease;
+    }
+
+    .ratio-16-10 {
+      aspect-ratio: 16 / 10;
+    }
+
+    .ratio-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    .ratio-3-2 {
+      aspect-ratio: 3 / 2;
+    }
+
+    .plate-sheet img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: contain;
+      background-color: var(--bg-paper);
+    }
+
+    .plate-inspect-cue {
+      position: absolute;
+      inset-block-start: 0.75rem;
+      inset-inline-end: 0.75rem;
+      padding: 0.35rem 0.625rem;
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-strong);
+      color: var(--ink-primary);
+      font-size: var(--text-xs);
+      font-weight: 500;
+      opacity: 0;
+      transition: opacity var(--duration-fast) ease;
+    }
+
+    .plate-trigger:hover .plate-sheet,
+    .plate-trigger:focus-visible .plate-sheet {
+      border-color: var(--border-strong);
+    }
+
+    .plate-trigger:hover .plate-inspect-cue,
+    .plate-trigger:focus-visible .plate-inspect-cue {
+      opacity: 1;
+    }
+
+    @media (hover: none) {
+      .plate-inspect-cue {
+        opacity: 1;
+      }
+    }
+
+    .plate-caption {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.35rem 1.5rem;
+      padding-block-end: 0.625rem;
+      border-block-end: 1px solid var(--border-subtle);
+      font-size: var(--text-xs);
+      color: var(--ink-secondary);
+    }
+
+    .caption-main {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.5rem 0.75rem;
+      max-inline-size: 72ch;
+    }
+
+    .caption-code {
+      color: var(--ink-primary);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .caption-meta {
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    /* Dense Project Brief */
+    .brief-band {
+      padding-block: clamp(1.5rem, 3vw, 2.5rem);
+      border-block: 1px solid var(--border-subtle);
+      background-color: var(--bg-canvas);
+    }
+
+    .brief-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 1.5rem 2rem;
+    }
+
+    .brief-aside {
+      grid-column: 1 / span 4;
+      display: grid;
+      align-content: start;
+      gap: 1.25rem;
+    }
+
+    .tools-block {
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    .tools-label {
+      font-size: 0.6875rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .tools-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.875rem;
+      font-size: var(--text-xs);
+      color: var(--ink-primary);
+    }
+
+    .brief-content {
+      grid-column: 5 / -1;
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .prose {
+      display: grid;
+      gap: 0.875rem;
+      font-size: var(--text-base);
+      color: var(--ink-secondary);
+      max-inline-size: 62ch;
+    }
+
+    .prose :global(strong) {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    .program-table {
+      inline-size: 100%;
+      border-collapse: collapse;
+      font-size: var(--text-xs);
+    }
+
+    .program-table caption {
+      text-align: start;
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      padding-block-end: 0.5rem;
+    }
+
+    .program-table th,
+    .program-table td {
+      text-align: start;
+      padding: 0.55rem 0.75rem 0.55rem 0;
+      border-block-end: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    .program-table thead th {
+      border-block-start: 1px solid var(--border-strong);
+      border-block-end: 1px solid var(--border-strong);
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .program-table .num {
+      text-align: end;
+      white-space: nowrap;
+      padding-inline-end: 1.25rem;
+    }
+
+    /* Prev / Next Pager */
+    .project-pager {
+      border-block-start: 1px solid var(--border-strong);
+      padding-block: 1.5rem 0.5rem;
+    }
+
+    .pager-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 1rem 2rem;
+    }
+
+    .pager-link {
+      display: grid;
+      gap: 0.15rem;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .pager-prev {
+      justify-items: start;
+    }
+
+    .pager-next {
+      justify-items: end;
+      text-align: end;
+    }
+
+    .pager-dir {
+      font-size: var(--text-xs);
+      color: var(--ink-muted);
+    }
+
+    .pager-title {
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .pager-link:hover .pager-title {
+      text-decoration: underline;
+      text-underline-offset: 0.2rem;
+    }
+
+    .pager-meta {
+      font-size: var(--text-xs);
+      color: var(--ink-secondary);
+    }
+
+    .pager-index {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.5rem 0.875rem;
+      border: 1px solid var(--border-subtle);
+      color: var(--ink-primary);
+      white-space: nowrap;
+    }
+
+    .pager-index:hover {
+      border-color: var(--ink-primary);
+    }
+
+    @media (width <= 960px) {
+      .header-grid,
+      .brief-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .title-block,
+      .spec-grid,
+      .brief-aside,
+      .brief-content {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (width <= 640px) {
+      .spec-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pager-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .pager-index {
+        grid-column: 1 / -1;
+        justify-self: start;
+        order: 3;
+      }
+    }
+  }
+</style>

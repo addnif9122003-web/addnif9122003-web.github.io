@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="PL. 03 — Solar Altitude &amp; Shadow Projection Diagram (Diagram, Scale 1:50, Ratio 4:3)">
+  <defs>
+    <pattern id="hatch-existing" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#4A4A48" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0D0D0D" stroke-width="0.75" opacity="0.5"/>
+    </pattern>
+    <pattern id="hatch-court" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="12" x2="12" y2="0" stroke="#C8C8C4" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="grid-fine" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DEDED9" stroke-width="0.6"/>
+    </pattern>
+    
+  </defs>
+
+  <rect width="1200" height="900" fill="#F6F6F4"/>
+  
+  <g stroke="#0D0D0D" stroke-width="1" opacity="0.65">
+    <path d="M 28 42 H 38 M 42 28 V 38"/>
+    <path d="M 1162 42 H 1172 M 1158 28 V 38"/>
+    <path d="M 28 858 H 38 M 42 862 V 872"/>
+    <path d="M 1162 858 H 1172 M 1158 862 V 872"/>
+  </g>
+
+  <!-- Primary drafting sheet -->
+  <rect x="42" y="42" width="1116" height="816" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.2"/>
+  <rect x="43" y="43" width="1114" height="760" fill="url(#grid-fine)" opacity="0.48"/>
+
+  <!-- Inner drafting registration border -->
+  <line x1="42" y1="804" x2="1158" y2="804" stroke="#0D0D0D" stroke-width="1"/>
+  <rect x="56" y="56" width="1088" height="734" fill="none" stroke="#C8C8C4" stroke-width="0.7"/>
+
+  <!-- Top plate eyebrow -->
+  <text x="68" y="76" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.4">PHYSICAL MODEL / DIAGRAM</text>
+  <text x="1132" y="76" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.1">WIREFRAME SLOT — REPLACE WITH ORIGINAL DRAWING</text>
+
+  <!-- Drawing Content -->
+  <g>
+    <line x1="110" y1="635" x2="1090" y2="635" stroke="#0D0D0D" stroke-width="2.2"/>
+<rect x="330" y="275" width="440" height="14" fill="none" stroke="#4A4A48" stroke-width="1"/>
+<rect x="345" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="379" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="413" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="447" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="481" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="515" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="549" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="583" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="617" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="651" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="685" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="719" y="275" width="12" height="36" fill="#0D0D0D"/>
+<rect x="753" y="275" width="12" height="36" fill="#0D0D0D"/>
+<line x1="140" y1="195" x2="900" y2="635" stroke="#4A4A48" stroke-width="1.2" stroke-dasharray="10 5"/>
+<text x="140" y="187" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">30°</text>
+<line x1="270" y1="135" x2="560" y2="635" stroke="#4A4A48" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="270" y="127" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">60°</text>
+<line x1="520" y1="120" x2="658" y2="635" stroke="#4A4A48" stroke-width="1.2" stroke-dasharray="2 4"/>
+<text x="520" y="112" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">75°</text>
+<rect x="360" y="635" width="260" height="12" fill="#0D0D0D" opacity="0.25"/>
+<rect x="440" y="651" width="320" height="12" fill="#0D0D0D" opacity="0.5"/>
+<rect x="520" y="667" width="380" height="12" fill="#0D0D0D" opacity="0.8"/>
+<g font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10" fill="#4A4A48">
+    <text x="920" y="645">75° NOON</text>
+    <text x="920" y="661">60° MID</text>
+    <text x="920" y="677">30° LOW</text>
+  </g>
+<g><rect x="140" y="725" width="55" height="6" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="0.9"/><rect x="195" y="725" width="55" height="6" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/><rect x="250" y="725" width="55" height="6" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="0.9"/><rect x="305" y="725" width="55" height="6" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/><line x1="140" y1="721" x2="140" y2="735" stroke="#0D0D0D" stroke-width="0.7"/><text x="140" y="748" text-anchor="start" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">0</text><line x1="213.33333333333331" y1="721" x2="213.33333333333331" y2="735" stroke="#0D0D0D" stroke-width="0.7"/><text x="213.33333333333331" y="748" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">1</text><line x1="286.66666666666663" y1="721" x2="286.66666666666663" y2="735" stroke="#0D0D0D" stroke-width="0.7"/><text x="286.66666666666663" y="748" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">2</text><line x1="360" y1="721" x2="360" y2="735" stroke="#0D0D0D" stroke-width="0.7"/><text x="360" y="748" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">4 m</text></g>
+  </g>
+
+  <!-- Architectural Title Block -->
+  <g>
+    <line x1="146" y1="804" x2="146" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="667" y1="804" x2="667" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="846" y1="804" x2="846" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="1002" y1="804" x2="1002" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+
+    <text x="60" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">PLATE</text>
+    <text x="60" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="500" fill="#0D0D0D">PL. 03</text>
+
+    <text x="164" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DRAWING TITLE</text>
+    <text x="164" y="844" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0D0D0D">Solar Altitude &amp; Shadow Projection Diagram</text>
+
+    <text x="683" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">SCALE</text>
+    <text x="683" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">1:50</text>
+
+    <text x="862" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">RATIO</text>
+    <text x="862" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">4:3</text>
+
+    <text x="1018" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DIM / UNIT</text>
+    <text x="1018" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#4A4A48">1200×900</text>
+  </g>
+</svg>

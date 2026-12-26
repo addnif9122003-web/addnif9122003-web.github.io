@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000" role="img" aria-label="PL. 04 — Cutaway Axonometric — Shell vs. Insertion (Axonometric, Scale 1:150, Ratio 3:2)">
+  <defs>
+    <pattern id="hatch-existing" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#4A4A48" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0D0D0D" stroke-width="0.75" opacity="0.5"/>
+    </pattern>
+    <pattern id="hatch-court" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="12" x2="12" y2="0" stroke="#C8C8C4" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="grid-fine" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DEDED9" stroke-width="0.6"/>
+    </pattern>
+    
+  </defs>
+
+  <rect width="1500" height="1000" fill="#F6F6F4"/>
+  
+  <g stroke="#0D0D0D" stroke-width="1" opacity="0.65">
+    <path d="M 28 42 H 38 M 42 28 V 38"/>
+    <path d="M 1462 42 H 1472 M 1458 28 V 38"/>
+    <path d="M 28 958 H 38 M 42 962 V 972"/>
+    <path d="M 1462 958 H 1472 M 1458 962 V 972"/>
+  </g>
+
+  <!-- Primary drafting sheet -->
+  <rect x="42" y="42" width="1416" height="916" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.2"/>
+  <rect x="43" y="43" width="1414" height="860" fill="url(#grid-fine)" opacity="0.48"/>
+
+  <!-- Inner drafting registration border -->
+  <line x1="42" y1="904" x2="1458" y2="904" stroke="#0D0D0D" stroke-width="1"/>
+  <rect x="56" y="56" width="1388" height="834" fill="none" stroke="#C8C8C4" stroke-width="0.7"/>
+
+  <!-- Top plate eyebrow -->
+  <text x="68" y="76" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.4">ADAPTIVE REUSE / AXONOMETRIC</text>
+  <text x="1432" y="76" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.1">WIREFRAME SLOT — REPLACE WITH ORIGINAL DRAWING</text>
+
+  <!-- Drawing Content -->
+  <g>
+    <polygon points="720,320 1062.95,518 907.06,608 564.12,410" fill="#F6F6F4" stroke="#4A4A48" stroke-width="1"/>
+<polygon points="720,320 1062.95,518 1062.95,374 720,176" fill="url(#hatch-existing)" stroke="#0D0D0D" stroke-width="1.4"/>
+<polygon points="1062.95,518 907.06,608 907.06,464 1062.95,374" fill="url(#hatch-existing)" stroke="#0D0D0D" stroke-width="1.4"/>
+<polygon points="720,320 564.12,410 564.12,311 720,221" fill="none" stroke="#4A4A48" stroke-width="1" stroke-dasharray="5 4"/>
+<polygon points="727.79,347.9 836.91,410.9 732.47,471.2 623.35,408.2" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.5"/>
+<polygon points="727.79,275.9 836.91,338.9 732.47,399.2 623.35,336.2" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.6"/>
+<line x1="836.91" y1="410.9" x2="836.91" y2="338.9" stroke="#0D0D0D" stroke-width="1.4"/>
+<line x1="732.47" y1="471.2" x2="732.47" y2="399.2" stroke="#0D0D0D" stroke-width="1.4"/>
+<line x1="623.35" y1="408.2" x2="623.35" y2="336.2" stroke="#0D0D0D" stroke-width="1.4"/>
+<polygon points="899.27,446.9 1008.39,509.9 903.94,570.2 794.82,507.2" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.5"/>
+<polygon points="899.27,374.9 1008.39,437.9 903.94,498.2 794.82,435.2" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.6"/>
+<line x1="1008.39" y1="509.9" x2="1008.39" y2="437.9" stroke="#0D0D0D" stroke-width="1.4"/>
+<line x1="903.94" y1="570.2" x2="903.94" y2="498.2" stroke="#0D0D0D" stroke-width="1.4"/>
+<line x1="794.82" y1="507.2" x2="794.82" y2="435.2" stroke="#0D0D0D" stroke-width="1.4"/>
+<g font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">
+    <text x="230" y="250">EXISTING ENVELOPE (HATCHED)</text>
+    <text x="230" y="268" fill="#6E6E6A">RETAINED PARTY WALLS</text>
+    <text x="1040" y="610">INDEPENDENT GALLERY MODULES</text>
+    <text x="1040" y="628" fill="#6E6E6A">CLEAR 40 mm SHADOW OFFSET</text>
+  </g>
+
+  <g transform="translate(1340, 195)">
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#0D0D0D" stroke-width="1"/>
+    <path d="M 0 -20 L 0 20" stroke="#0D0D0D" stroke-width="0.9"/>
+    <path d="M 0 -20 L 6 -2 L 0 -5 Z" fill="#0D0D0D"/>
+    <path d="M 0 -20 L -6 -2 L 0 -5 Z" fill="none" stroke="#0D0D0D" stroke-width="0.9"/>
+    <text x="0" y="-27" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D" letter-spacing="1.2">N</text>
+  </g>
+  </g>
+
+  <!-- Architectural Title Block -->
+  <g>
+    <line x1="146" y1="904" x2="146" y2="958" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="835" y1="904" x2="835" y2="958" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="1062" y1="904" x2="1062" y2="958" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="1260" y1="904" x2="1260" y2="958" stroke="#C8C8C4" stroke-width="0.9"/>
+
+    <text x="60" y="925" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">PLATE</text>
+    <text x="60" y="944" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="500" fill="#0D0D0D">PL. 04</text>
+
+    <text x="164" y="925" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DRAWING TITLE</text>
+    <text x="164" y="944" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0D0D0D">Cutaway Axonometric — Shell vs. Insertion</text>
+
+    <text x="851" y="925" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">SCALE</text>
+    <text x="851" y="944" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">1:150</text>
+
+    <text x="1078" y="925" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">RATIO</text>
+    <text x="1078" y="944" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">3:2</text>
+
+    <text x="1276" y="925" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DIM / UNIT</text>
+    <text x="1276" y="944" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#4A4A48">1500×1000</text>
+  </g>
+</svg>

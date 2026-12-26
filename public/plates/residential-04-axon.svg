@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="PL. 04 — Exploded Axonometric — Split Volumes &amp; Bridge (Axonometric, Scale 1:150, Ratio 4:3)">
+  <defs>
+    <pattern id="hatch-existing" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#4A4A48" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0D0D0D" stroke-width="0.75" opacity="0.5"/>
+    </pattern>
+    <pattern id="hatch-court" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="12" x2="12" y2="0" stroke="#C8C8C4" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="grid-fine" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DEDED9" stroke-width="0.6"/>
+    </pattern>
+    
+  </defs>
+
+  <rect width="1200" height="900" fill="#F6F6F4"/>
+  
+  <g stroke="#0D0D0D" stroke-width="1" opacity="0.65">
+    <path d="M 28 42 H 38 M 42 28 V 38"/>
+    <path d="M 1162 42 H 1172 M 1158 28 V 38"/>
+    <path d="M 28 858 H 38 M 42 862 V 872"/>
+    <path d="M 1162 858 H 1172 M 1158 862 V 872"/>
+  </g>
+
+  <!-- Primary drafting sheet -->
+  <rect x="42" y="42" width="1116" height="816" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.2"/>
+  <rect x="43" y="43" width="1114" height="760" fill="url(#grid-fine)" opacity="0.48"/>
+
+  <!-- Inner drafting registration border -->
+  <line x1="42" y1="804" x2="1158" y2="804" stroke="#0D0D0D" stroke-width="1"/>
+  <rect x="56" y="56" width="1088" height="734" fill="none" stroke="#C8C8C4" stroke-width="0.7"/>
+
+  <!-- Top plate eyebrow -->
+  <text x="68" y="76" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.4">RESIDENTIAL / AXONOMETRIC</text>
+  <text x="1132" y="76" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.1">WIREFRAME SLOT — REPLACE WITH ORIGINAL DRAWING</text>
+
+  <!-- Drawing Content -->
+  <g>
+    <line x1="560" y1="560" x2="560" y2="164" stroke="#C8C8C4" stroke-width="0.85" stroke-dasharray="4 4"/>
+<line x1="684.71" y1="632" x2="684.71" y2="236" stroke="#C8C8C4" stroke-width="0.85" stroke-dasharray="4 4"/>
+<line x1="435.29" y1="776" x2="435.29" y2="380" stroke="#C8C8C4" stroke-width="0.85" stroke-dasharray="4 4"/>
+<line x1="310.58" y1="704" x2="310.58" y2="308" stroke="#C8C8C4" stroke-width="0.85" stroke-dasharray="4 4"/>
+<polygon points="560,560 684.71,632 435.29,776 310.58,704" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.5"/>
+<polygon points="482.06,623 575.59,677 513.23,713 419.7,659" fill="url(#hatch-court)" stroke="#4A4A48" stroke-width="1"/>
+<polygon points="560,420 684.71,492 591.18,546 466.47,474" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.3"/>
+<polygon points="560,366 684.71,438 591.18,492 466.47,420" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.3"/>
+<line x1="684.71" y1="492" x2="684.71" y2="438" stroke="#0D0D0D" stroke-width="1.1"/>
+<line x1="591.18" y1="546" x2="591.18" y2="492" stroke="#0D0D0D" stroke-width="1.1"/>
+<line x1="466.47" y1="474" x2="466.47" y2="420" stroke="#0D0D0D" stroke-width="1.1"/>
+<polygon points="404.12,510 528.82,582 435.29,636 310.58,564" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.3"/>
+<polygon points="404.12,456 528.82,528 435.29,582 310.58,510" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.3"/>
+<line x1="528.82" y1="582" x2="528.82" y2="528" stroke="#0D0D0D" stroke-width="1.1"/>
+<line x1="435.29" y1="636" x2="435.29" y2="582" stroke="#0D0D0D" stroke-width="1.1"/>
+<line x1="310.58" y1="564" x2="310.58" y2="510" stroke="#0D0D0D" stroke-width="1.1"/>
+<polygon points="466.47,474 488.29,486.6 425.94,522.6 404.12,510" fill="#F6F6F4" stroke="#0D0D0D" stroke-width="1.1"/>
+<polygon points="560,266 700.3,347 595.85,407.3 455.56,326.3" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.6"/>
+<line x1="508.56" y1="270.5" x2="648.85" y2="351.5" stroke="#0D0D0D" stroke-width="1.3"/>
+<polygon points="399.44,358.7 539.74,439.7 435.29,500 295,419" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.6"/>
+<line x1="348" y1="363.2" x2="488.29" y2="444.2" stroke="#0D0D0D" stroke-width="1.3"/>
+<g font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">
+    <text x="820" y="295">03 / ROOF ENVELOPE</text>
+    <line x1="700" y1="291" x2="810" y2="291" stroke="#4A4A48" stroke-width="0.8"/>
+    <text x="820" y="455">02 / SPLIT UPPER VOLUMES</text>
+    <line x1="710" y1="451" x2="810" y2="451" stroke="#4A4A48" stroke-width="0.8"/>
+    <text x="820" y="615">01 / GROUND &amp; LIGHTWELL</text>
+    <line x1="700" y1="611" x2="810" y2="611" stroke="#4A4A48" stroke-width="0.8"/>
+  </g>
+
+  <g transform="translate(1040, 195)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#0D0D0D" stroke-width="1"/>
+    <path d="M 0 -18 L 0 18" stroke="#0D0D0D" stroke-width="0.9"/>
+    <path d="M 0 -18 L 6 -2 L 0 -5 Z" fill="#0D0D0D"/>
+    <path d="M 0 -18 L -6 -2 L 0 -5 Z" fill="none" stroke="#0D0D0D" stroke-width="0.9"/>
+    <text x="0" y="-25" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D" letter-spacing="1.2">N</text>
+  </g>
+  </g>
+
+  <!-- Architectural Title Block -->
+  <g>
+    <line x1="146" y1="804" x2="146" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="667" y1="804" x2="667" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="846" y1="804" x2="846" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="1002" y1="804" x2="1002" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+
+    <text x="60" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">PLATE</text>
+    <text x="60" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="500" fill="#0D0D0D">PL. 04</text>
+
+    <text x="164" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DRAWING TITLE</text>
+    <text x="164" y="844" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0D0D0D">Exploded Axonometric — Split Volumes &amp; Bridge</text>
+
+    <text x="683" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">SCALE</text>
+    <text x="683" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">1:150</text>
+
+    <text x="862" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">RATIO</text>
+    <text x="862" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">4:3</text>
+
+    <text x="1018" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DIM / UNIT</text>
+    <text x="1018" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#4A4A48">1200×900</text>
+  </g>
+</svg>

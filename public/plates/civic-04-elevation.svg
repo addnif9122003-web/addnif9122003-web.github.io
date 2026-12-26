@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="PL. 04 — South Facade Bay Elevation &amp; Screen Rhythm (Elevation, Scale 1:50, Ratio 4:3)">
+  <defs>
+    <pattern id="hatch-existing" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#4A4A48" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0D0D0D" stroke-width="0.75" opacity="0.5"/>
+    </pattern>
+    <pattern id="hatch-court" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="12" x2="12" y2="0" stroke="#C8C8C4" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="grid-fine" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DEDED9" stroke-width="0.6"/>
+    </pattern>
+    
+  </defs>
+
+  <rect width="1200" height="900" fill="#F6F6F4"/>
+  
+  <g stroke="#0D0D0D" stroke-width="1" opacity="0.65">
+    <path d="M 28 42 H 38 M 42 28 V 38"/>
+    <path d="M 1162 42 H 1172 M 1158 28 V 38"/>
+    <path d="M 28 858 H 38 M 42 862 V 872"/>
+    <path d="M 1162 858 H 1172 M 1158 862 V 872"/>
+  </g>
+
+  <!-- Primary drafting sheet -->
+  <rect x="42" y="42" width="1116" height="816" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.2"/>
+  <rect x="43" y="43" width="1114" height="760" fill="url(#grid-fine)" opacity="0.48"/>
+
+  <!-- Inner drafting registration border -->
+  <line x1="42" y1="804" x2="1158" y2="804" stroke="#0D0D0D" stroke-width="1"/>
+  <rect x="56" y="56" width="1088" height="734" fill="none" stroke="#C8C8C4" stroke-width="0.7"/>
+
+  <!-- Top plate eyebrow -->
+  <text x="68" y="76" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.4">CIVIC / ELEVATION</text>
+  <text x="1132" y="76" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.1">WIREFRAME SLOT — REPLACE WITH ORIGINAL DRAWING</text>
+
+  <!-- Drawing Content -->
+  <g>
+    <line x1="110" y1="635" x2="1090" y2="635" stroke="#0D0D0D" stroke-width="2.2"/>
+<rect x="170" y="613" width="860" height="22" fill="#F6F6F4" stroke="#0D0D0D" stroke-width="1.3"/>
+<rect x="145" y="340" width="910" height="32" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.8"/>
+<rect x="180" y="255" width="320" height="85" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.2"/>
+<rect x="170" y="242" width="340" height="14" fill="#0D0D0D"/>
+<rect x="180" y="372" width="210" height="241" fill="none" stroke="#0D0D0D" stroke-width="1.1"/>
+<line x1="191" y1="372" x2="191" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="202" y1="372" x2="202" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="213" y1="372" x2="213" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="224" y1="372" x2="224" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="235" y1="372" x2="235" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="246" y1="372" x2="246" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="257" y1="372" x2="257" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="268" y1="372" x2="268" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="279" y1="372" x2="279" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="290" y1="372" x2="290" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="301" y1="372" x2="301" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="312" y1="372" x2="312" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="323" y1="372" x2="323" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="334" y1="372" x2="334" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="345" y1="372" x2="345" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="356" y1="372" x2="356" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="367" y1="372" x2="367" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="378" y1="372" x2="378" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="389" y1="372" x2="389" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<rect x="420" y="372" width="140" height="241" fill="none" stroke="#0D0D0D" stroke-width="1.1"/>
+<line x1="438" y1="372" x2="438" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="456" y1="372" x2="456" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="474" y1="372" x2="474" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="492" y1="372" x2="492" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="510" y1="372" x2="510" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="528" y1="372" x2="528" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="546" y1="372" x2="546" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<rect x="640" y="372" width="170" height="241" fill="none" stroke="#0D0D0D" stroke-width="1.1"/>
+<line x1="651" y1="372" x2="651" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="662" y1="372" x2="662" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="673" y1="372" x2="673" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="684" y1="372" x2="684" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="695" y1="372" x2="695" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="706" y1="372" x2="706" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="717" y1="372" x2="717" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="728" y1="372" x2="728" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="739" y1="372" x2="739" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="750" y1="372" x2="750" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="761" y1="372" x2="761" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="772" y1="372" x2="772" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="783" y1="372" x2="783" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="794" y1="372" x2="794" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<line x1="805" y1="372" x2="805" y2="613" stroke="#C8C8C4" stroke-width="0.7"/>
+<rect x="840" y="372" width="180" height="241" fill="none" stroke="#0D0D0D" stroke-width="1.1"/>
+<line x1="851" y1="372" x2="851" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="862" y1="372" x2="862" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="873" y1="372" x2="873" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="884" y1="372" x2="884" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="895" y1="372" x2="895" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="906" y1="372" x2="906" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="917" y1="372" x2="917" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="928" y1="372" x2="928" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="939" y1="372" x2="939" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="950" y1="372" x2="950" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="961" y1="372" x2="961" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="972" y1="372" x2="972" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="983" y1="372" x2="983" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="994" y1="372" x2="994" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="1005" y1="372" x2="1005" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<line x1="1016" y1="372" x2="1016" y2="613" stroke="#4A4A48" stroke-width="0.95"/>
+<rect x="560" y="372" width="80" height="241" fill="#F6F6F4" stroke="#0D0D0D" stroke-width="1.2"/>
+<line x1="600" y1="372" x2="600" y2="613" stroke="#4A4A48" stroke-width="0.9"/>
+<g stroke="#4A4A48" stroke-width="0.8" fill="#4A4A48" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" text-anchor="middle">
+    <line x1="180" y1="185" x2="1020" y2="185"/>
+    <line x1="180" y1="175" x2="180" y2="195"/>
+    <line x1="420" y1="175" x2="420" y2="195"/>
+    <line x1="640" y1="175" x2="640" y2="195"/>
+    <line x1="840" y1="175" x2="840" y2="195"/>
+    <line x1="1020" y1="175" x2="1020" y2="195"/>
+    <text x="300" y="174">MODULE 200 mm</text>
+    <text x="530" y="174">THRESHOLD</text>
+    <text x="740" y="174">COURTYARD</text>
+    <text x="930" y="174">LOUVER BAY</text>
+  </g>
+
+  <g>
+    <path d="M 100 242 L 107 235 L 93 235 Z" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/>
+    <path d="M 100 242 L 107 235 L 100 235 Z" fill="#0D0D0D"/>
+    <text x="112" y="239" text-anchor="start" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">+7.60</text>
+  </g>
+
+  <g>
+    <path d="M 100 340 L 107 333 L 93 333 Z" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/>
+    <path d="M 100 340 L 107 333 L 100 333 Z" fill="#0D0D0D"/>
+    <text x="112" y="337" text-anchor="start" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">+6.00</text>
+  </g>
+
+  <g>
+    <path d="M 100 635 L 107 628 L 93 628 Z" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/>
+    <path d="M 100 635 L 107 628 L 100 628 Z" fill="#0D0D0D"/>
+    <text x="112" y="632" text-anchor="start" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">±0.00</text>
+  </g>
+<g><rect x="860" y="715" width="52.5" height="6" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="0.9"/><rect x="912.5" y="715" width="52.5" height="6" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/><rect x="965" y="715" width="52.5" height="6" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="0.9"/><rect x="1017.5" y="715" width="52.5" height="6" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/><line x1="860" y1="711" x2="860" y2="725" stroke="#0D0D0D" stroke-width="0.7"/><text x="860" y="738" text-anchor="start" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">0</text><line x1="930" y1="711" x2="930" y2="725" stroke="#0D0D0D" stroke-width="0.7"/><text x="930" y="738" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">1</text><line x1="1000" y1="711" x2="1000" y2="725" stroke="#0D0D0D" stroke-width="0.7"/><text x="1000" y="738" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">2</text><line x1="1070" y1="711" x2="1070" y2="725" stroke="#0D0D0D" stroke-width="0.7"/><text x="1070" y="738" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">4 m</text></g>
+  </g>
+
+  <!-- Architectural Title Block -->
+  <g>
+    <line x1="146" y1="804" x2="146" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="667" y1="804" x2="667" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="846" y1="804" x2="846" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="1002" y1="804" x2="1002" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+
+    <text x="60" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">PLATE</text>
+    <text x="60" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="500" fill="#0D0D0D">PL. 04</text>
+
+    <text x="164" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DRAWING TITLE</text>
+    <text x="164" y="844" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0D0D0D">South Facade Bay Elevation &amp; Screen Rhythm</text>
+
+    <text x="683" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">SCALE</text>
+    <text x="683" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">1:50</text>
+
+    <text x="862" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">RATIO</text>
+    <text x="862" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">4:3</text>
+
+    <text x="1018" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DIM / UNIT</text>
+    <text x="1018" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#4A4A48">1200×900</text>
+  </g>
+</svg>

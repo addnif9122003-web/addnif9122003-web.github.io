@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="PL. 01 — Infill Plot Plans — Levels 01 &amp; 02 (8 × 24 m) (Floor Plan, Scale 1:100, Ratio 4:3)">
+  <defs>
+    <pattern id="hatch-existing" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#4A4A48" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="hatch-cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0D0D0D" stroke-width="0.75" opacity="0.5"/>
+    </pattern>
+    <pattern id="hatch-court" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="12" x2="12" y2="0" stroke="#C8C8C4" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="grid-fine" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DEDED9" stroke-width="0.6"/>
+    </pattern>
+    
+  </defs>
+
+  <rect width="1200" height="900" fill="#F6F6F4"/>
+  
+  <g stroke="#0D0D0D" stroke-width="1" opacity="0.65">
+    <path d="M 28 42 H 38 M 42 28 V 38"/>
+    <path d="M 1162 42 H 1172 M 1158 28 V 38"/>
+    <path d="M 28 858 H 38 M 42 862 V 872"/>
+    <path d="M 1162 858 H 1172 M 1158 862 V 872"/>
+  </g>
+
+  <!-- Primary drafting sheet -->
+  <rect x="42" y="42" width="1116" height="816" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.2"/>
+  <rect x="43" y="43" width="1114" height="760" fill="url(#grid-fine)" opacity="0.48"/>
+
+  <!-- Inner drafting registration border -->
+  <line x1="42" y1="804" x2="1158" y2="804" stroke="#0D0D0D" stroke-width="1"/>
+  <rect x="56" y="56" width="1088" height="734" fill="none" stroke="#C8C8C4" stroke-width="0.7"/>
+
+  <!-- Top plate eyebrow -->
+  <text x="68" y="76" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.4">RESIDENTIAL / FLOOR PLAN</text>
+  <text x="1132" y="76" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A" letter-spacing="1.1">WIREFRAME SLOT — REPLACE WITH ORIGINAL DRAWING</text>
+
+  <!-- Drawing Content -->
+  <g>
+    <line x1="210" y1="167" x2="210" y2="703" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="210" cy="151" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="210" y="155" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">A</text>
+  </g>
+<line x1="365" y1="167" x2="365" y2="703" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="365" cy="151" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="365" y="155" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">B</text>
+  </g>
+<line x1="520" y1="167" x2="520" y2="703" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="520" cy="151" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="520" y="155" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">C</text>
+  </g>
+<line x1="188" y1="195" x2="538" y2="195" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="172" cy="195" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="172" y="199" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">1</text>
+  </g>
+<line x1="188" y1="317" x2="538" y2="317" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="172" cy="317" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="172" y="321" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">2</text>
+  </g>
+<line x1="188" y1="440" x2="538" y2="440" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="172" cy="440" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="172" y="444" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">3</text>
+  </g>
+<line x1="188" y1="563" x2="538" y2="563" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="172" cy="563" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="172" y="567" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">4</text>
+  </g>
+<line x1="188" y1="685" x2="538" y2="685" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="172" cy="685" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="172" y="689" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">5</text>
+  </g>
+<rect x="210" y="195" width="310" height="490" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.8"/>
+<rect x="210" y="195" width="9" height="490" fill="#0D0D0D"/>
+<rect x="511" y="195" width="9" height="490" fill="#0D0D0D"/>
+<rect x="210" y="275" width="310" height="8" fill="#0D0D0D"/>
+<rect x="210" y="410" width="310" height="8" fill="#0D0D0D"/>
+<rect x="250" y="418" width="230" height="120" fill="url(#hatch-court)" stroke="#4A4A48" stroke-width="1"/>
+<rect x="210" y="538" width="310" height="8" fill="#0D0D0D"/>
+<line x1="230" y1="295" x2="272" y2="295" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="305" x2="272" y2="305" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="315" x2="272" y2="315" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="325" x2="272" y2="325" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="335" x2="272" y2="335" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="345" x2="272" y2="345" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="355" x2="272" y2="355" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="365" x2="272" y2="365" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="375" x2="272" y2="375" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="385" x2="272" y2="385" stroke="#4A4A48" stroke-width="0.9"/>
+<line x1="230" y1="395" x2="272" y2="395" stroke="#4A4A48" stroke-width="0.9"/>
+<g font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10" fill="#0D0D0D" text-anchor="middle">
+        <text x="365" y="241">SETBACK / CARPORT</text>
+        <text x="378" y="349">LIVING ROOM</text>
+        <text x="365" y="481">LIGHTWELL COURT</text>
+        <text x="365" y="615">DINING &amp; SERVICE</text>
+      </g>
+<text x="210" y="723" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#0D0D0D" letter-spacing="0.8">LEVEL 01 — GROUND (+0.00)</text>
+<line x1="660" y1="167" x2="660" y2="703" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="660" cy="151" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="660" y="155" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">A</text>
+  </g>
+<line x1="815" y1="167" x2="815" y2="703" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="815" cy="151" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="815" y="155" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">B</text>
+  </g>
+<line x1="970" y1="167" x2="970" y2="703" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+
+  <g>
+    <circle cx="970" cy="151" r="11" fill="#FFFFFF" stroke="#4A4A48" stroke-width="0.9"/>
+    <text x="970" y="155" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D">C</text>
+  </g>
+<line x1="638" y1="195" x2="988" y2="195" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+<line x1="638" y1="317" x2="988" y2="317" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+<line x1="638" y1="440" x2="988" y2="440" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+<line x1="638" y1="563" x2="988" y2="563" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+<line x1="638" y1="685" x2="988" y2="685" stroke="#C8C8C4" stroke-width="0.8" stroke-dasharray="8 5"/>
+<rect x="660" y="195" width="310" height="490" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.8"/>
+<rect x="660" y="195" width="9" height="490" fill="#0D0D0D"/>
+<rect x="961" y="195" width="9" height="490" fill="#0D0D0D"/>
+<rect x="660" y="260" width="310" height="8" fill="#0D0D0D"/>
+<rect x="660" y="410" width="310" height="8" fill="#0D0D0D"/>
+<rect x="700" y="418" width="230" height="120" fill="#F6F6F4" stroke="#4A4A48" stroke-width="1"/>
+<line x1="700" y1="418" x2="930" y2="538" stroke="#C8C8C4" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="930" y1="418" x2="700" y2="538" stroke="#C8C8C4" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="660" y="538" width="310" height="8" fill="#0D0D0D"/>
+<rect x="669" y="418" width="31" height="120" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1"/>
+<g font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10" fill="#0D0D0D" text-anchor="middle">
+        <text x="815" y="233">LOGGIA</text>
+        <text x="815" y="341">BEDROOM 01</text>
+        <text x="815" y="481">VOID</text>
+        <text x="815" y="615">BEDROOM 02</text>
+      </g>
+<text x="660" y="723" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#0D0D0D" letter-spacing="0.8">LEVEL 02 — UPPER (+3.20)</text>
+<text x="365" y="752" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#6E6E6A">PLOT 8.0 × 24.0 m</text>
+
+  <g transform="translate(1060, 210)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#0D0D0D" stroke-width="1"/>
+    <path d="M 0 -18 L 0 18" stroke="#0D0D0D" stroke-width="0.9"/>
+    <path d="M 0 -18 L 6 -2 L 0 -5 Z" fill="#0D0D0D"/>
+    <path d="M 0 -18 L -6 -2 L 0 -5 Z" fill="none" stroke="#0D0D0D" stroke-width="0.9"/>
+    <text x="0" y="-25" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#0D0D0D" letter-spacing="1.2">N</text>
+  </g>
+<g><rect x="860" y="725" width="50" height="6" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="0.9"/><rect x="910" y="725" width="50" height="6" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/><rect x="960" y="725" width="50" height="6" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="0.9"/><rect x="1010" y="725" width="50" height="6" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="0.9"/><line x1="860" y1="721" x2="860" y2="735" stroke="#0D0D0D" stroke-width="0.7"/><text x="860" y="748" text-anchor="start" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">0</text><line x1="926.6666666666666" y1="721" x2="926.6666666666666" y2="735" stroke="#0D0D0D" stroke-width="0.7"/><text x="926.6666666666666" y="748" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">2</text><line x1="993.3333333333334" y1="721" x2="993.3333333333334" y2="735" stroke="#0D0D0D" stroke-width="0.7"/><text x="993.3333333333334" y="748" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">4</text><line x1="1060" y1="721" x2="1060" y2="735" stroke="#0D0D0D" stroke-width="0.7"/><text x="1060" y="748" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#4A4A48">8 m</text></g>
+  </g>
+
+  <!-- Architectural Title Block -->
+  <g>
+    <line x1="146" y1="804" x2="146" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="667" y1="804" x2="667" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="846" y1="804" x2="846" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+    <line x1="1002" y1="804" x2="1002" y2="858" stroke="#C8C8C4" stroke-width="0.9"/>
+
+    <text x="60" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">PLATE</text>
+    <text x="60" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="500" fill="#0D0D0D">PL. 01</text>
+
+    <text x="164" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DRAWING TITLE</text>
+    <text x="164" y="844" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0D0D0D">Infill Plot Plans — Levels 01 &amp; 02 (8 × 24 m)</text>
+
+    <text x="683" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">SCALE</text>
+    <text x="683" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">1:100</text>
+
+    <text x="862" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">RATIO</text>
+    <text x="862" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#0D0D0D">4:3</text>
+
+    <text x="1018" y="825" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" fill="#6E6E6A" letter-spacing="1">DIM / UNIT</text>
+    <text x="1018" y="844" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#4A4A48">1200×900</text>
+  </g>
+</svg>

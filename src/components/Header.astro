@@ -1,0 +1,112 @@
+---
+import { SITE } from '../data/site';
+
+const pathname = Astro.url.pathname;
+const isHome = pathname === '/' || pathname.startsWith('/projects/');
+const isAbout = pathname === '/about' || pathname === '/about/';
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="wordmark">{SITE.shortName.toUpperCase()}</a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li>
+          <a href="/" class="nav-link" aria-current={isHome ? 'page' : undefined}>Work</a>
+        </li>
+        <li>
+          <a href="/about" class="nav-link" aria-current={isAbout ? 'page' : undefined}>About</a>
+        </li>
+        <li>
+          <a href={SITE.cvPath} class="nav-link" target="_blank" rel="noopener">
+            CV <span aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <p class="print-only mono print-url">{SITE.url}</p>
+  </div>
+</header>
+
+<style>
+  @layer components {
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background-color: var(--bg-canvas);
+      border-block-end: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      min-block-size: var(--header-height);
+      display: flex;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .wordmark {
+      font-family: var(--font-display);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      color: var(--ink-primary);
+      white-space: nowrap;
+      min-block-size: 2.25rem;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: safe center;
+      gap: clamp(0.875rem, 2.5vw, 1.75rem);
+    }
+
+    .nav-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2rem;
+      min-block-size: 2.25rem;
+      min-inline-size: 1.5rem;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      text-decoration: none;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      transition: color var(--duration-fast) ease;
+    }
+
+    .nav-link:hover {
+      color: var(--ink-primary);
+    }
+
+    .nav-link[aria-current='page'] {
+      color: var(--ink-primary);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.35rem;
+    }
+
+    .print-url {
+      font-size: 0.6875rem;
+      color: var(--ink-secondary);
+    }
+
+    @media (width <= 420px) {
+      .wordmark {
+        font-size: 0.6875rem;
+        letter-spacing: 0.04em;
+      }
+
+      .nav-link {
+        font-size: 0.75rem;
+      }
+    }
+  }
+</style>
